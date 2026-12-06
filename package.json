@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Backend PusatResApp Web — menghubungkan toko App Premium ke payment gateway BuatQris (QRIS).","engines":{"node":">=18"},"main":"server.js","name":"pusatresapp-web-backend","scripts":{"start":"node server.js"},"version":"1.0.0"}

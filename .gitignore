@@ -1,0 +1,12 @@
+# Kredensial — JANGAN PERNAH di-push
+.env
+.env.local
+
+# Dependensi
+node_modules/
+
+# Data order tersimpan (berisi data transaksi toko) — jangan ikut ke repo
+data/
+
+# Log
+*.log
